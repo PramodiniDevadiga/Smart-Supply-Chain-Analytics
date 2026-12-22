@@ -48,3 +48,20 @@ Pramodini
 
 ## Project Domain
 Data Analytics | Supply Chain Management | Business Intelligence
+
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](images/Executive_Overview.png)
+
+### 2. Inventory & Warehouse Analysis
+![Inventory Analysis](images/Inventory_Analysis.png)
+
+### 3. Sales & Profitability Analysis
+![Sales and Profitability](images/Sales_Profitability.png)
+
+## Project Documentation
+Refer to the `docs` folder for the complete project report.
+
+## Author
+Pramodini
